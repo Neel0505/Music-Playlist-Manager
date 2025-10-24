@@ -1,0 +1,7 @@
+------ Current Playlist ------
+1. Perfect - Ed Sheeran (4.20 mins)
+2. Believer - Imagine Dragons (3.50 mins)
+3. Shape of You - Ed Sheeran (4.00 mins)
+------------------------------
+Now Playing: Perfect
+Undo successful: Removed last added song 'Shape of You'.
